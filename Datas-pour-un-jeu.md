@@ -1,5 +1,4 @@
-*Données nécessaires pour un jeu :*
-
+# Données nécessaires pour un jeu :
 - Nom
 - Fond / plateau
 - Liste d'items (Pions, pièces, etc) avec nombre en jeu
